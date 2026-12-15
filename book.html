@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>翻页年鉴 · 54 位 NBA 球员 | NBA 集锦</title>
+  <meta name="description" content="可翻页的 NBA 球星年鉴：54 位球员、5 个时代、162 个招牌动作、270 段生平，一页一页翻完篮球史。" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261215a" />
+  <link rel="stylesheet" href="assets/css/book.css?v=20261215a" />
+</head>
+<body class="book-body">
+
+  <!-- 顶栏 -->
+  <header class="book-top">
+    <a class="brand" href="index.html">
+      <span class="ball"></span>
+      <span>NBA<span class="accent">集锦</span></span>
+    </a>
+    <div class="book-top-meta">
+      <span class="bt-tag">翻页年鉴 · 2026 版</span>
+      <a class="bt-link" href="players.html">球星汇总</a>
+      <a class="bt-link" href="index.html">返回首页</a>
+    </div>
+  </header>
+
+  <!-- 装订中（首屏反馈，避免手机上长时间白屏） -->
+  <div class="bk-boot" id="bkBoot">
+    <div class="bk-boot-in">
+      <span class="bk-ball"></span>
+      <b>正在装订年鉴</b>
+      <em>54 位球员 · 130 页 · 首次打开稍等片刻</em>
+    </div>
+  </div>
+
+  <!-- 舞台 -->
+  <main class="stage" id="stage">
+    <div class="stage-glow"></div>
+    <div class="dust" id="dust" aria-hidden="true"></div>
+
+    <div class="book-area" id="bookArea">
+      <div class="book-scale" id="bookScale">
+        <div class="book" id="book">
+          <div class="book-shadow"></div>
+          <div class="book-edges" aria-hidden="true"></div>
+          <div class="sheets" id="sheets"></div>
+          <div class="spine" aria-hidden="true"></div>
+          <div class="ribbon" id="ribbon" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hint" id="hint">
+      <span class="hint-hand">☜</span>
+      点击右侧页角 / 拖动 / 方向键 翻页
+    </div>
+  </main>
+
+  <!-- 控制条 -->
+  <div class="hud" id="hud">
+    <button class="hud-btn" id="prevBtn" aria-label="上一页">‹</button>
+    <div class="hud-track">
+      <div class="hud-bar"><div class="hud-fill" id="hudFill"></div></div>
+      <div class="hud-info">
+        <span id="pageLabel">封面</span>
+        <span class="dot">·</span>
+        <span id="chapLabel">卷首</span>
+      </div>
+    </div>
+    <button class="hud-btn" id="nextBtn" aria-label="下一页">›</button>
+    <div class="hud-tools">
+      <button class="hud-chip" id="tocBtn">目录</button>
+      <button class="hud-chip" id="randBtn" title="随机翻到一位球员（快捷键 R）">🎲 随机</button>
+      <button class="hud-chip" id="soundBtn" aria-pressed="true">🔊 翻页声</button>
+      <button class="hud-chip" id="fullBtn">⛶</button>
+    </div>
+  </div>
+
+  <!-- 目录浮层 -->
+  <div class="toc-sheet" id="tocSheet" hidden>
+    <div class="toc-panel">
+      <div class="toc-head">
+        <div>
+          <div class="eyebrow">Contents</div>
+          <h2>目录</h2>
+        </div>
+        <button class="toc-close" id="tocClose" aria-label="关闭">✕</button>
+      </div>
+      <div class="toc-body" id="tocBody"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/data.js?v=20261215a"></script>
+  <script src="assets/js/social.js?v=20261215a"></script>
+  <script src="assets/js/book.js?v=20261215a"></script>
+  <script>
+    // 兜底：万一脚本没跑起来，把「装订中」换成可读的提示，方便判断卡在哪
+    setTimeout(function () {
+      var b = document.getElementById("bkBoot");
+      if (!b || b.classList.contains("off")) return;
+      var em = b.querySelector("em");
+      if (em) em.textContent = "加载时间有点长……如果一直停在这里，请刷新重试";
+    }, 12000);
+  </script>
+</body>
+</html>

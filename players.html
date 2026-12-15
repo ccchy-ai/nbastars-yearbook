@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>球星汇总 · NBA 精彩操作集锦</title>
+  <meta name="description" content="NBA 各球星生涯汇总：按位置与时代筛选，查看招牌操作与生涯名场面。" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261215a" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <span class="ball"></span>
+        <span>NBA<span class="accent">集锦</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">首页</a>
+        <a href="players.html" class="active">球星汇总</a>
+        <a href="players.html#highlights">招牌操作</a>
+        <a href="book.html">翻页年鉴</a>
+        <a href="about.html">关于</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:48px;">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">All Stars</div>
+        <h2>球星汇总</h2>
+        <p>共收录 <strong id="totalCount">0</strong> 位传奇球星。可按位置、时代筛选，或直接搜索你心中的那一位。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search">
+          <span>🔍</span>
+          <input id="searchInput" type="text" placeholder="搜索球星姓名 / 绰号 / 球队…" />
+        </div>
+        <div class="filters" id="posFilters">
+          <button class="chip active" data-pos="all">全部位置</button>
+          <button class="chip" data-pos="PG">控卫 PG</button>
+          <button class="chip" data-pos="SG">分卫 SG</button>
+          <button class="chip" data-pos="SF">小前 SF</button>
+          <button class="chip" data-pos="PF">大前 PF</button>
+          <button class="chip" data-pos="C">中锋 C</button>
+        </div>
+      </div>
+
+      <div class="filters" id="eraFilters" style="margin-bottom:28px;">
+        <button class="chip active" data-era="all">全部时代</button>
+        <button class="chip" data-era="80s">80 年代</button>
+        <button class="chip" data-era="90s">90 年代</button>
+        <button class="chip" data-era="00s">00 年代</button>
+        <button class="chip" data-era="10s">10 年代</button>
+        <button class="chip" data-era="20s">20 年代</button>
+      </div>
+
+      <div class="grid cols-4" id="playerGrid"><!-- JS render --></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="ball"></span><span>NBA<span class="accent">集锦</span></span></a>
+      <div class="links">
+        <a href="index.html">首页</a>
+        <a href="players.html">球星汇总</a>
+        <a href="book.html">翻页年鉴</a>
+        <a href="about.html">关于</a>
+      </div>
+      <div class="note">纯前端作业项目 · 资料为公开篮球常识整理，非官方数据</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js?v=20261215a"></script>
+  <script src="assets/js/players.js?v=20261215a"></script>
+</body>
+</html>

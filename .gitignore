@@ -1,0 +1,15 @@
+# 依赖与构建缓存
+node_modules/
+dist/
+.workbuddy/
+
+# 本机发布标记文件
+*.genie
+
+# 2.6GB 本地高清视频（GitHub 无法承载，页面视频走 B 站外链/本地可选）
+assets/video/
+
+# 操作系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NBA 球星生涯精彩操作集锦</title>
+  <meta name="description" content="纯前端展示 NBA 各球星生涯精彩操作集锦：球星汇总、招牌动作、生涯时间线。" />
+  <link rel="stylesheet" href="assets/css/style.css?v=20261215a" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <span class="ball"></span>
+        <span>NBA<span class="accent">集锦</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html" class="active">首页</a>
+        <a href="players.html">球星汇总</a>
+        <a href="players.html#highlights">招牌操作</a>
+        <a href="book.html">翻页年鉴</a>
+        <a href="about.html">关于</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <video class="hero-bg" autoplay muted loop playsinline preload="metadata" aria-hidden="true">
+      <source src="assets/video/court.mp4" type="video/mp4" />
+    </video>
+    <div class="container">
+      <span class="tag">🏀 篮球经典 · 生涯高光</span>
+      <h1>NBA 球星生涯<br /><span class="hl">精彩操作集锦</span></h1>
+      <p class="lead">
+        从飞人乔丹到死神杜兰特，从黑曼巴到希腊怪兽——这里收录传奇球星们最让人血脉偾张的招牌动作、关键球与生涯名场面，带你重温篮球史上的经典瞬间。
+      </p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="players.html">浏览球星汇总 →</a>
+        <a class="btn btn-ghost" href="book.html">翻开年鉴 📖</a>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><div class="num" id="statPlayers">12</div><div class="label">收录传奇球星</div></div>
+        <div class="stat"><div class="num" id="statMoves">36+</div><div class="label">精选精彩操作</div></div>
+        <div class="stat"><div class="num">40+</div><div class="label">累计总冠军</div></div>
+        <div class="stat"><div class="num" id="statEras">6</div><div class="label">跨越时代</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured players -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Featured Stars</div>
+        <h2>精选球星</h2>
+        <p>人气最高的几位传奇，点击卡片查看完整生涯集锦与招牌操作。</p>
+      </div>
+      <div class="grid cols-4" id="featuredGrid"><!-- JS render --></div>
+    </div>
+  </section>
+
+  <!-- Highlights strip -->
+  <section class="section" id="highlights" style="background:var(--bg-soft);border-top:1px solid var(--border);border-bottom:1px solid var(--border);">
+    <div class="container">
+      <div class="section-head">
+        <div class="eyebrow">Signature Moves</div>
+        <h2>那些封神的招牌操作</h2>
+        <p>每一个动作，都是一段被反复播放的篮球记忆。</p>
+      </div>
+      <div class="hl-list" id="hlList"><!-- JS render --></div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container" style="text-align:center;">
+      <div class="section-head" style="margin-bottom:18px;">
+        <h2>想看更多？进入球星汇总</h2>
+        <p style="margin:0 auto;">按位置、按时代筛选，找到你心中的那一位 GOAT。</p>
+      </div>
+      <a class="btn btn-primary" href="players.html">查看全部球星 →</a>
+      <a class="btn btn-ghost" href="book.html" style="margin-left:10px;">翻页年鉴 📖</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="ball"></span><span>NBA<span class="accent">集锦</span></span></a>
+      <div class="links">
+        <a href="index.html">首页</a>
+        <a href="players.html">球星汇总</a>
+        <a href="players.html#highlights">招牌操作</a>
+        <a href="book.html">翻页年鉴</a>
+        <a href="about.html">关于</a>
+      </div>
+      <div class="note">纯前端作业项目 · 资料为公开篮球常识整理，非官方数据</div>
+    </div>
+  </footer>
+
+  <script src="assets/js/data.js?v=20261215a"></script>
+  <script src="assets/js/main.js?v=20261215a"></script>
+</body>
+</html>

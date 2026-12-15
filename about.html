@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>关于 · NBA 精彩操作集锦</title>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261215a" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="ball"></span><span>NBA<span class="accent">集锦</span></span></a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">首页</a>
+        <a href="players.html">球星汇总</a>
+        <a href="book.html">翻页年鉴</a>
+        <a href="players.html#highlights">招牌操作</a>
+        <a href="about.html" class="active">关于</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="菜单">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container" style="max-width:760px;">
+      <div class="section-head">
+        <div class="eyebrow">About</div>
+        <h2>关于本项目</h2>
+      </div>
+      <div style="background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);padding:28px;">
+        <p style="color:var(--text-dim);">
+          这是一个<strong style="color:var(--text)">纯前端</strong>的篮球主题展示网站，主题是「NBA 各球星生涯精彩操作集锦」。网站不依赖任何后端服务，仅由 HTML / CSS / 原生 JavaScript 构建，可直接用浏览器打开运行。
+        </p>
+        <h3 style="margin:22px 0 8px;">功能概览</h3>
+        <ul style="color:var(--text-dim);padding-left:20px;line-height:2;">
+          <li><strong style="color:var(--text)">首页</strong>：Hero 介绍、数据概览、精选球星、招牌操作展示。</li>
+          <li><strong style="color:var(--text)">球星汇总</strong>：卡片网格，支持按位置 / 时代筛选与关键词搜索。</li>
+          <li><strong style="color:var(--text)">球星详情</strong>：荣誉徽章、<strong style="color:var(--text)">生平经历</strong>（成长 / 成名 / 巅峰 / 转折 / 如今 五个阶段）、精彩操作集锦、<strong style="color:var(--text)">集锦视频</strong>（真实 NBA 高光合辑，已转载至本站自托管，离线可播）、生涯时间线。</li>
+          <li><strong style="color:var(--text)">球迷看台</strong>：每位球员页底部都有<strong style="color:var(--text)">点赞</strong>与<strong style="color:var(--text)">留言</strong>模块，可以给喜欢的球星点个赞，也可以留下自己的评价和看法；年鉴翻页视图里，档案页页脚同样可以点赞、点开浮层写两句。</li>
+          <li><strong style="color:var(--text)">翻页年鉴</strong>：把所有球员按年代编成一本 130 页的书，支持拖动页角 / 方向键翻页、目录跳转、随机翻页。</li>
+        </ul>
+        <h3 style="margin:22px 0 8px;">技术说明</h3>
+        <p style="color:var(--text-dim);">
+          全部球星资料存于 <code>assets/js/data.js</code>，页面通过原生 JS 渲染，便于后续增删球星或扩展更多维度（如数据统计图表等）。
+        </p>
+        <p style="color:var(--text-dim);margin-top:10px;">
+          球迷看台的点赞与留言同样不经过服务器：数据保存在浏览器的 <code>localStorage</code> 中，因此每台设备看到的是自己的点赞与留言，刷新、关闭浏览器都不会丢失，但换设备不会同步。
+        </p>
+        <p style="color:var(--text-dim);margin-top:10px;">
+          集锦视频的选取与转载规则：通过哔哩哔哩官方接口检索，仅保留 <strong style="color:var(--text)">「允许转载」且非付费、非充电专属</strong> 的投稿（优先选用球队官方账号作品），随后将视频文件<strong style="color:var(--text)">下载至本站本地自托管</strong>播放——不依赖任何第三方播放器，离线亦可观看。
+        </p>
+        <p style="color:var(--text-faint);margin-top:18px;font-size:13px;">
+          免责声明：本站资料为公开篮球常识整理，用于学习与作业展示，非官方数据，部分表述为通俗化描述。集锦视频均为哔哩哔哩投稿中<strong>作者已授权转载</strong>的作品，转载时保留原视频标题与 UP 主信息，版权归原视频作者及相应权利人所有；仅用于学习交流，请勿用于商业用途。若相关权利人认为不妥，可联系删除。
+        </p>
+      </div>
+      <a class="btn btn-primary" style="margin-top:24px;" href="players.html">去球星汇总 →</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <a class="brand" href="index.html"><span class="ball"></span><span>NBA<span class="accent">集锦</span></span></a>
+      <div class="links">
+        <a href="index.html">首页</a>
+        <a href="players.html">球星汇总</a>
+        <a href="book.html">翻页年鉴</a>
+        <a href="about.html">关于</a>
+      </div>
+      <div class="note">纯前端作业项目 · 资料为公开篮球常识整理，非官方数据</div>
+    </div>
+  </footer>
+
+  <script>
+    const t = document.getElementById("navToggle");
+    const l = document.getElementById("navLinks");
+    if (t && l) t.addEventListener("click", () => l.classList.toggle("open"));
+  </script>
+</body>
+</html>
